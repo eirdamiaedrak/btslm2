@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>bedtime stries for little me</title>
+	<style type="text/css">
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+KR:wght@200..900&display=swap');
+	html {
+  			font-family: "Noto Serif KR", serif;
+  			font-weight: 800;
+  			font-size: 16px;
+  			line-height: 2;
+  			word-break: keep-all;
+		}
+	</style>
+	<style>
+		*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+		html{
+	font-family: 'Noto Serif KR', sans-serif;
+  	line-height: 1.7;}
+	a {
+	  text-decoration: none;
+	  color: midnightblue;
+	  font-size: 1rem;
+	  font-weight: 600;
+	  transition: color 0.3s, background 0.3s;
+	  text-align: left;}
+	ul {
+	    list-style: none;
+	    display: flex;
+	    align-items: left;
+	    text-align: left;
+	    gap: 30px;}
+	nav ul li a {width: 100%; display: flex;
+		justify-content: space-evenly; padding: 20px 20px;
+	    text-align: left;}
+	 .divider {
+		  height: 30px;
+		  border-left: 2px solid midnightblue;
+		  opacity: 1;}
+	.top-nav {display: flex; align-items: center; gap: 12px; font-family: Inter, sans-serif; font-size:16px; color: midnightblue;}
+  	body, h1, h2, p, ol. ul {margin: 0; padding: 0}
+		body {background: white; color: white}
+		h1 {font-family: 'Noto Serif KR';font-weight: 900;font-size: 3rem;}
+		h2 {font-family: 'Noto Serif KR';font-weight: 800;font-size: 3rem;padding-top: 50px;padding-bottom: 20px;}
+		p {font-family: 'Noto Serif KR'; font-size: 1.5rem;padding-bottom: 50px; text-align: center;}
+		img {width: 100%;display: block; margin: 0 auto;}
+		.bg-header{background: url('header.jpg'); 
+			background-repeat: no-repeat; width: 100%;min-height: 100vh;background-size: contain;}
+		header {height: 140vh; background-image: url('header.jpg'); background-repeat: no-repeat; width: 100%;min-height: 100vh;background-size: contain;}
+		.intro-section{display: flex; justify-content: center;gap: 120px;margin-left: 100px}
+		.circle{width: 450px; heigth: 450px;border: 2px solid midnightblue;border-radius: 50%;display: flex; align-items: center; justify-content: center; padding: 40px; box-sizing: border-box;}
+		.circle p {font-family: 'Noto Serif KR'; sans-serif; font-size:18px; line-height: 1.6;color: midnightblue; text-align: center;}
+		.star-svg {position: relative; font-size: 16px; width: 500px; height: 420px}
+		.star-shape {width:420px; height: 420px; transform: scaleX(1.2);transform: scaleY(1.2);transform-origin: center;}
+		.star-svg p { position: absolute; top:50%;left: 50%;transform: translate(-68%, -41%);color: white; font-family: 'Noto Serif KR', sans-serif; line-height: 1.6; font-size: 16px; line-height: 1.6; width: 40%; text-align: center;}
+		.wrap{ height: auto; margin: auto; padding-top: 40px; position: relative; text-align:center; }
+		h2 {font-family: 'Noto Serif KR'; text-align: center; font-size: 6.5rem; color: midnightblue; padding-top: 150px;   padding-left:20px; padding-right:20px;}
+    	p1 {font-family: 'Noto Serif KR'; font-size: 16px; color: midnightblue; padding-bottom: 150px; padding-top:30px; padding-bottom: 50px ; text-align: center;}
+    	.story-menu {max-width: 1200px; margin: 80px auto; display: flex; justify-content: space-around; align-items: center; gap: 80px;}
+		.shape {width: 360px; height: 360px; display: flex; align-items: center; text-align: center; justify-content: center ;font-family: 'Inter', sans-serif;}
+		.circle1 { background: midnightblue; border-radius: 50%; color: white;}
+		.circle1 p {width: 70%; font-size: 26px; line-height: 1.35; color: white; text-align: center;}
+		.circle1:hover{transform: scale(1.05);}
+		.top-nav2 {display: flex; align-items: center;  gap: 12px;font-family: Inter, sans-serif; font-size: 16px; color: purple;  padding-top: 100px;}
+		.divider2 { height: 30px;border-left: 2px solid purple;opacity: 1;}
+		a2 {
+			  text-decoration: none;
+			  color: purple;
+			  font-size: 1rem;
+			  font-weight: 600;
+			  transition: color 0.3s, background 0.3s;
+			  text-align: left;
+			}
+
+		ul2 {
+			    list-style: none;
+			    display: flex;
+			    align-items: left;
+			    text-align: left;
+			    gap: 50px;
+			}
+		nav ul2 li2 a2 {
+			    padding: 20px 20px;
+			    text-align: left;
+			}
+		.bg-kancilcover{background: url('kancilcover.jpg');}
+		.bg-jackcover {background-image: url('jackcover.jpg');background-repeat: no-repeat; width: 100%;min-height: 100vh;}
+		.bg-mahsuricover {background-image: url('mahsuricover.jpg');background-repeat: no-repeat; width: 100%;min-height: 100vh;background-size: contain;}
+		.kancil-open{background: url(kancil-open.jpg);}
+	
+.story-panel {
+  position: relative;
+  min-height: 100vh;           
+  background-color: #ffffff;
+  overflow: hidden;           
+}
+.story-kancil::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 70%;                 
+  height: 100%;
+  background-image: url('');  
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: contain;    
+}
+
+.story-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 60px;
+}
+
+.story-text {
+  width: 40%;                  
+  z-index: 1;
+  position: relative;          
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: purple;              
+}
+
+.kancil-bg-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #a70091;
+  overflow: hidden;
+}
+
+.kancil-bg {
+position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%; 
+  display: block;
+  object-position: center;
+}
+
+.kancil-bg.base {
+  z-index: 1;
+}
+
+.kancil-bg.half,
+.kancil-bg.closed {
+  z-index: 2;
+  opacity: 0;
+}
+
+.kancil-text-overlay {
+ position: absolute;
+  z-index: 3;       
+  color: #ffffff;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 24px;
+  line-height: 1.8;
+  width: 40%;
+  margin-left: 60px;
+  padding-top: 120px;
+  margin-right: 60px; 
+}
+
+@keyframes blink-half {
+  0%, 70%, 100% { opacity: 0; }
+  72%, 74%      { opacity: 1; }
+}
+
+@keyframes blink-closed {
+  0%, 72%, 100% { opacity: 0; }
+  74%, 76%      { opacity: 1; }
+}
+
+.kancil-bg.half {
+  animation: blink-half 4s infinite;
+}
+
+.kancil-bg.closed {
+  animation: blink-closed 4s infinite;
+}
+.ending-page {
+  min-height: 100vh;
+  background: #a70091;         
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.ending-panel {
+  position: relative;
+  width: 110%;
+  max-width: 1202px;
+  height: 102vh;
+  background: #ffffff;
+  border-radius: 50% 50% 0 0 / 30% 30% 0 0; 
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  width: 120px;
+  height: auto;
+  fill: #a70091;  
+}
+
+
+.star-top {
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.star-left-top {
+  top: 32%;
+  left: 8%;
+}
+
+.star-right-top {
+  top: 32%;
+  right: 8%;
+}
+
+.star-left-bottom {
+  bottom: 8%;
+  left: 8%;
+}
+
+.star-right-bottom {
+  bottom: 8%;
+  right: 8%;
+}
+
+.ending-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40%;
+  text-align: left;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #a70091;  
+}
+.top-nav3 {display: flex; align-items: center;  gap: 12px;font-family: Inter, sans-serif; font-size: 16px; color: teal;}
+a3 {
+	  text-decoration: none;
+	  color: teal;
+	  font-size: 1rem;
+	  font-weight: 600;
+	  transition: color 0.3s, background 0.3s;
+	  text-align: left;}
+	ul3 {
+	    list-style: none;
+	    display: flex;
+	    align-items: left;
+	    text-align: left;
+	    gap: 50px;}
+	nav ul li a {width: 100%; display: flex;
+		justify-content: space-evenly; padding: 20px 20px;
+	    text-align: left;}
+	 .divider3 {
+		  height: 30px;
+		  border-left: 2px solid teal;
+		  opacity: 1;}
+	
+.beans-page {
+  position: relative;
+  min-height: 100vh;
+  background: #ffffff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.beans-text {
+  max-width: 420px;
+  color: #009999;
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 22px;
+  line-height: 1.7;
+  text-align: left;
+  z-index: 10; 
+}
+
+.bean {
+  position: absolute;
+  width: 220px;      
+  pointer-events: none;
+}
+
+
+.bean-1 { top: 70px;   left: 70px;  animation: float 7s ease-in-out infinite; }
+.bean-2 { top: 90px;   right: 90px; animation: float 6s ease-in-out infinite; }
+.bean-3 { bottom: 80px; left: 80px; animation: float 5.5s ease-in-out infinite; }
+.bean-4 { bottom: 110px; right: 70px; animation: float 7.5s ease-in-out infinite; }
+.bean-5 { top: 260px; right: 260px; width: 160px; animation: float 6.5s ease-in-out infinite; }
+
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-15px); }
+}
+
+.jack-text {
+  max-width: 420px;
+  color:teal;           
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  padding-left: 80px;
+}
+.jack-vine {
+  position: relative;
+  min-height: 100vh;
+  padding: 80px 60px;       
+  background-color: #ffffff;
+  background-image: url("beanstalk.jpg");  
+  background-repeat: no-repeat;
+  background-position: right bottom;   
+  background-size: auto 95%;             
+
+  display: flex;
+  align-items: flex-start;  
+}
+.top-nav4 {display: flex; align-items: center;  gap: 12px;font-family: Inter, sans-serif; font-size: 16px; color: deeppink;}
+a4 {
+	  text-decoration: none;
+	  color: deeppink;
+	  font-size: 1rem;
+	  font-weight: 600;
+	  transition: color 0.3s, background 0.3s;
+	  text-align: left;}
+	ul4 {
+	    list-style: none;
+	    display: flex;
+	    align-items: left;
+	    text-align: left;
+	    gap: 50px;}
+	nav ul li a {width: 100%; display: flex;
+		justify-content: space-evenly; padding: 20px 20px;
+	    text-align: left;}
+	 .divider4 {
+		  height: 30px;
+		  border-left: 2px solid deeppink;
+		  opacity: 1;}
+	.footer{
+		margin-top: 150px;
+		width:100%;
+		padding: 100px 15%;
+		background: midnightblue;
+		color: white;
+		display: flex;
+	}
+	.footer div{
+		text-align: center;
+	}
+	.col-2{
+		flex-grow:2 ;
+
+	}
+	.footer div h3{
+		font-weight: 300;
+		margin-bottom: 30px;
+		letter-spacing: 1px;
+	}
+	.col-1 a{
+		display: block;
+		text-decoration:  none;
+		color: white;
+		margin-bottom: 10px;
+	}
+	form input{
+		width: 400px;
+		height:45px;
+		border-radius: 4px;
+		text-align: center;
+		margin-top: 20px;
+		margin-bottom: 40px;
+		outline: none;
+		border:none;
+	}
+	form button{
+		background: transparent;
+		border: 2px solid #fff;
+		color: #fff;
+		border-radius: 30px;
+		padding: 10px 30px;
+		font-size:15px;
+		cursor:pointer ;
+		margin-left: 112px;
+	}
+	.menu{
+		padding-left: 700px ;
+	}
+</style>
+</head>
+<body>
+	 <nav class="top-nav">
+      <ul class="flex">
+        <li><a href="#home">BSTLM</a></li>
+        <span class="divider"></span>
+        <li><a href="#discover">Intro:</a></li>
+        <span class="divider"></span>
+        <li><a href="#about">"The Stories To Warm Memories"</a></li>
+        <span class="divider"></span>
+        <li><a href="#home" class="menu">Menu ● ● ●</a></li>
+        </ul>
+      </nav>
+     <header class="header.jpg">
+     	<div class= "wrap">
+     	</div>
+     </header>
+     <section class="intro-section">
+     <div class="circle">
+      <p>
+        잠들기 전에 이야기를 들려주던 그  
+        부드러운 목소리를 기억하나요?  
+        마법 같은 세상으로 이끌던 꿈의 속삭임을 떠올려 보세요.  
+        오늘 밤, 우리의 잠자리 동화를 펼치며  
+        별들이 꿈꾸기 시작하는 곳으로 함께 떠나봅시다.
+      </p>
+    </div>
+    <div class="star-svg">
+    <svg class="star-shape" width="420" viewBox="0 0 100 100">
+      <polygon points= "50,5 65,33 100,40 75,58 85,95 50,72 15,95 25,58 0,40 35,32"
+    style="fill:midnightblue;" />
+  </svg>
+    <p>
+      매일 밤, 달이 떠오르고 방안이 고요해질 때면 우리 안의 작은 세계가 깨어납니다.구름은 성이 되고, 별들은 졸린 하늘에게 이야기를 들려줍니다.
+    </p>
+  </div>
+</section>
+ <section>
+    <section class="wrap">
+    <h2>꿈의 밤이 다가오고 있습니다</h2>
+    <p1>(세 개의 잠자리 이야기 속으로 들어가 보세요)</p1>
+  </section>
+  <section class="story-menu">
+  	<div class="shape circle1">
+  		<p>
+  			Sang Kancil And<br>The Crocodiles<br><span>(상 칸칠과 악어들)</span>
+  		</p>
+  	</div>
+  	<div class="shape circle1">
+  		<p>
+  			Jack And The Beanstalk<br><span>(잭과 콩나무)</span>
+
+  		</p1>
+  	</div>
+  	<div class="shape circle1">
+  		<p>
+  			Mahsuri<br><span>(마수리)</span>
+  		</p>
+  	</div>
+  </section>
+  <section>
+  <nav class="top-nav2">
+      <ul class="flex">
+        <li2><a2 href="#home">BSTLM</a2></li2>
+        <span class="divider2"></span>
+        <li2><a2 href="#discover">Story 1:</a2></li2>
+        <span class="divider2"></span>
+        <li2><a2 href="#about">"Sang Kancil And The Crocodiles"</a2></li2>
+        <span class="divider2"></span>
+         <li2><a2 href="#home" class="menu">Menu ● ● ●</a2></li2>
+        </ul>
+      </nav>
+      <section id="kancil">
+      	<section class="kancilcover.jpg">
+      		<img src="kancilcover.jpg" class="img1">
+
+      	<section class="story-panel story-kancil">
+  <div class="story-inner">
+    <div class="story-text">
+      <p>깊은 숲속에 상 칸칠이라는 영리한 작은 사슴이 살고 있었다.</p>
+      <p>몸은 작았지만, 숲에서 가장 똑똑한 동물로 알려져 있었다.</p>
+      <p>
+        어느 더운 날, 칸칠은 강 건너편에 있는 달콤한 열매가 먹고 싶었다.<br>
+        하지만 강은 깊었고, 그 안에는 배고픈 악어들이 기다리고 있었다.
+      </p>
+      <p>
+        칸칠은 잠시 생각하더니 슬며시 미소를 지었다.<br>
+        좋은 생각이 떠오른 것이다.
+      </p>
+    </div>
+  </div>
+</section>
+<section class="kancil-bg-page">
+  <img src="kancil-open.jpg" class="kancil-bg base">
+  <img src="kancil-half.jpg" class="kancil-bg half">
+  <img src="kancil-close.jpg" class="kancil-bg closed">
+  <div class="kancil-text-overlay">
+    <p>“악어들아, 정글의 왕께서 너희를 잔치에 초대하셨다.<br>
+    하지만 먼저 몇 마리인지 세어야 한단다.”</p>
+
+    <p>악어들은 신이 나서 줄을 지어 강 위로 떠올랐다.<br>
+    하나, 둘, 셋… <br>칸칠은 악어들의 등을 밟으며 강을 건넜다.</p>
+  </div>
+
+</section>
+<section class="ending-page">
+  <div class="ending-panel">
+
+    <!-- stars -->
+    <svg class="star star-top" viewBox="0 0 100 100">
+      <polygon points="50,5 63,35 95,35 69,57 79,90 50,72 21,90 31,57 5,35 37,35" />
+    </svg>
+
+    <svg class="star star-left-top" viewBox="0 0 100 100">
+      <polygon points="50,5 63,35 95,35 69,57 79,90 50,72 21,90 31,57 5,35 37,35" />
+    </svg>
+
+    <svg class="star star-right-top" viewBox="0 0 100 100">
+      <polygon points="50,5 63,35 95,35 69,57 79,90 50,72 21,90 31,57 5,35 37,35" />
+    </svg>
+
+    <svg class="star star-left-bottom" viewBox="0 0 100 100">
+      <polygon points="50,5 63,35 95,35 69,57 79,90 50,72 21,90 31,57 5,35 37,35" />
+    </svg>
+
+    <svg class="star star-right-bottom" viewBox="0 0 100 100">
+      <polygon points="50,5 63,35 95,35 69,57 79,90 50,72 21,90 31,57 5,35 37,35" />
+    </svg>
+
+   
+    <div class="ending-text">
+      <p>
+        강을 다 건넌 칸칠은 깔깔 웃으며 말했다.<br>
+        “고맙다, 친구들. 하지만 잔치는 없다.<br>
+        이제 나는 맛있는 열매를 먹으러 간다.”
+      </p>
+
+      <p>
+        악어들은 화가 났지만, 이미 늦었다.<br>
+        칸칠은 웃음을 남기고 숲속으로 사라졌다.
+      </p>
+    </div>
+ </div>
+</section>
+<section>
+  <nav class="top-nav3">
+      <ul class="flex">
+        <li3><a3 href="#home">BSTLM</a3></li3>
+        <span class="divider3"></span>
+        <li3><a3 href="#discover">Story 2:</a3></li3>
+        <span class="divider3"></span>
+        <li3><a3 href="#about">"Jack And The Beanstalk"</a3></li3>
+        <span class="divider3"></span>
+         <li3><a3 href="#home" class="menu">Menu ● ● ●</a3></li3>
+        </ul>
+      </nav>
+  </section>
+<section id="jack" class="bg-jackcover">
+</section>
+<section class="beans-page">
+  <img src="bean.png" class="bean bean-1" alt="">
+  <img src="bean.png" class="bean bean-2" alt="">
+  <img src="bean.png" class="bean bean-3" alt="">
+  <img src="bean.png" class="bean bean-4" alt="">
+  <img src="bean.png" class="bean bean-5" alt="">
+  <div class="beans-text">
+    <p>
+      옛날에 잭이라는 가난한 소년이 엄마와 함께
+      작은 오두막에 살고 있었다.<br>그들은 가진 것이 거의 없었고, 단 하나의 소만 남아 있었다.<br>
+		<p>
+		어느 날, 엄마는 잭에게 소를 시장에 가져가 팔라고 했다.<br>하지만 길을 가던 잭은 이상한 노인을 만났다.<br>노인은 반짝이는 콩 다섯 알을 내밀며 말했다.<br>“이건 마법의 콩이란다.”.
+		</p>
+		<p>
+		잭은 호기심이 생겨 소를 콩과 바꾸었다.<br>집으로 돌아오자 엄마는 몹시 화를 냈다.<br>엄마는 콩을 창밖으로 던져버리고 잭을 재웠다.
+    </p>
+  </div>
+</section>
+<section class="jack-vine">
+  <div class="jack-text">
+    <p>
+      그날 밤, 놀라운 일이 일어났다.<br>
+      콩이 떨어진 자리에서 거대한 콩나무가 하늘 끝까지 자라난 것이었다.<br><br>
+
+      다음 날 아침, 잭은 콩나무를 타고 올라갔다.<br>
+      구름 위에는 커다란 성이 있었고, 그 안에는 거인이 살고 있었다.<br>
+      성 안에는 황금과, 황금알을 낳는 암탉, 그리고 노래하는 하프가 있었다<br><br>
+
+      거인이 잠든 틈을 타 잭은 보물을 들고 콩나무를 내려왔다.<br>
+      하지만 욕심이 생긴 잭은 다시 성으로 올라갔다.<br>
+      이번엔 거인이 깨어나 잭을 쫓기 시작했다.<br><br>
+
+      “피-파이-포-펌!” 거인의 목소리가 하늘을 울렸다.<br><br>
+
+      잭은 서둘러 내려와 외쳤다.<br>
+      “엄마, 도끼를 가져와!”<br><br>
+
+      둘은 함께 콩나무를 잘랐고, 거인은 땅으로 떨어졌다.<br>
+      그날 이후, 잭과 엄마는 행복하게 살았다.<br>
+      잭은 때때로 하늘을 올려다보며 구름 위의 세상을 떠올렸다.<br><br>   
+    </p>
+  </div>
+</section>
+<section>
+  <nav class="top-nav4">
+      <ul class="flex">
+        <li4><a4 href="#home">BSTLM</a4></li4>
+        <span class="divider4"></span>
+        <li4><a4 href="#discover">Story 3:</a4></li4>
+        <span class="divider4"></span>
+        <li4><a4 href="#about">"Mahsuri"</a4></li4>
+        <span class="divider4"></span>
+        <li4><a4 href="#home" class="menu">Menu ● ● ●</a4></li4>
+       
+        </ul>
+      </nav>
+  </section>
+  <section id="mahsuri" class="bg-mahsuricover">
+  </section>
+  <footer>
+  	<div class="footer">
+  		<div class="col-1">
+  			<h3>USEFUL LINKS</h3>
+  			<a href="#">About</a>
+  			<a href="#">Services</a>
+  			<a href="#">Contact</a>
+  			<a href="#">Shop</a>
+  			<a href="#">Blog</a>
+  		</div>
+  		<div class="col-2"></div>
+  			<form>
+  				<input type="email" placeholder="Your Email Address" required>
+  				<br>
+  				<button type="submit">SUBSCRIBE NOW</button>
+  				<p style="margin-top: 30px; font-size: 0.9rem; color: gray;">
+  				©BSTLM.com ALL rights reserved.<br>25100989 EIRDAMIA
+  			</p>
+  			</form>		
+  			</div>
+  		</footer>
+
+  	</div>
+
+	</section>
+  	</body>
+
+</html>
